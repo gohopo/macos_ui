@@ -3,6 +3,7 @@ import 'dart:io';
 import 'package:flutter/foundation.dart';
 import 'package:macos_ui/macos_ui.dart';
 import 'package:macos_ui/src/library.dart';
+import 'package:vector_math/vector_math_64.dart';
 
 export 'window_main_state_listener.dart';
 export 'accent_color_listener.dart';
@@ -89,4 +90,12 @@ class MacOSBrightnessOverrideHandler {
     WindowManipulator.overrideMacOSBrightness(dark: currentBrightness.isDark);
     _lastBrightness = currentBrightness;
   }
+}
+
+Matrix4 scaleByDouble(Matrix4 m4,double sx, double sy, double sz, double sw){
+  m4.scale(sx, sy, sz);
+  return m4;
+}
+Matrix4 scaleByVector3(Matrix4 m4,Vector3 v3){
+  return scaleByDouble(m4,v3.x, v3.y, v3.z, 1.0);
 }

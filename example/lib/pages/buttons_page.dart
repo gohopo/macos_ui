@@ -110,7 +110,7 @@ class _ButtonsPageState extends State<ButtonsPage> {
                                       startSize: 200,
                                       windowBreakpoint: 700,
                                       resizableSide: ResizableSide.left,
-                                      builder: (_, _) {
+                                      builder: (_, __) {
                                         return const Center(
                                           child: Text('Resizable Pane'),
                                         );
@@ -154,7 +154,7 @@ class _ButtonsPageState extends State<ButtonsPage> {
                                       startSize: 200,
                                       windowBreakpoint: 700,
                                       resizableSide: ResizableSide.left,
-                                      builder: (_, _) {
+                                      builder: (_, __) {
                                         return const Center(
                                           child: Text('Resizable Pane'),
                                         );
@@ -198,7 +198,7 @@ class _ButtonsPageState extends State<ButtonsPage> {
                                       startSize: 200,
                                       windowBreakpoint: 700,
                                       resizableSide: ResizableSide.left,
-                                      builder: (_, _) {
+                                      builder: (_, __) {
                                         return const Center(
                                           child: Text('Resizable Pane'),
                                         );
@@ -285,7 +285,7 @@ class _ButtonsPageState extends State<ButtonsPage> {
                                       startSize: 200,
                                       windowBreakpoint: 700,
                                       resizableSide: ResizableSide.left,
-                                      builder: (_, _) {
+                                      builder: (_, __) {
                                         return const Center(
                                           child: Text('Resizable Pane'),
                                         );
@@ -330,7 +330,7 @@ class _ButtonsPageState extends State<ButtonsPage> {
                                       startSize: 200,
                                       windowBreakpoint: 700,
                                       resizableSide: ResizableSide.left,
-                                      builder: (_, _) {
+                                      builder: (_, __) {
                                         return const Center(
                                           child: Text('Resizable Pane'),
                                         );
@@ -375,7 +375,7 @@ class _ButtonsPageState extends State<ButtonsPage> {
                                       startSize: 200,
                                       windowBreakpoint: 700,
                                       resizableSide: ResizableSide.left,
-                                      builder: (_, _) {
+                                      builder: (_, __) {
                                         return const Center(
                                           child: Text('Resizable Pane'),
                                         );

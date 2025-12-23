@@ -42,12 +42,12 @@ class _ResizablePanePageState extends State<ResizablePanePage> {
           startSize: 200,
           windowBreakpoint: 700,
           resizableSide: ResizableSide.right,
-          builder: (_, _) {
+          builder: (_, __) {
             return const Center(child: Text('Left Resizable Pane'));
           },
         ),
         ContentArea(
-          builder: (_, _) {
+          builder: (_, __) {
             return Column(
               children: [
                 const Flexible(
@@ -58,7 +58,7 @@ class _ResizablePanePageState extends State<ResizablePanePage> {
                   minSize: 50,
                   startSize: 200,
                   //windowBreakpoint: 600,
-                  builder: (_, _) {
+                  builder: (_, __) {
                     return const Center(child: Text('Bottom Resizable Pane'));
                   },
                   resizableSide: ResizableSide.top,

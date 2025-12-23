@@ -1293,6 +1293,7 @@ class _MacosTextFieldState extends State<MacosTextField>
           case TargetPlatform.iOS:
           case TargetPlatform.android:
           case TargetPlatform.fuchsia:
+          case TargetPlatform.ohos:
             textSelectionControls ??= cupertinoTextSelectionControls;
             break;
 

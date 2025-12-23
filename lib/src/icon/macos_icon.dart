@@ -115,8 +115,7 @@ class MacosIcon extends StatelessWidget {
       switch (textDirection) {
         case TextDirection.rtl:
           iconWidget = Transform(
-            transform: Matrix4.identity()
-              ..scaleByVector3(Vector3(-1.0, 1.0, 1.0)),
+            transform: scaleByVector3(Matrix4.identity(),Vector3(-1.0, 1.0, 1.0)),
             alignment: Alignment.center,
             transformHitTests: false,
             child: iconWidget,
